@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clinicamedicasanjoaquin.com/sitemap.xml
