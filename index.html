@@ -20,40 +20,105 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="css/estilos.css?v=20261217a">
+  <link rel="stylesheet" href="css/estilos.css?v=20261217c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  "name": "Clínica San Joaquín",
-  "telephone": "+524411009302",
-  "url": "https://clinicamedicasanjoaquin.com/",
-  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJq5817nmD04URualyXnNFU9M",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Dos sucursales: Tequisquiapan y Cadereyta de Montes",
-    "addressLocality": "Tequisquiapan y Cadereyta",
-    "addressRegion": "Querétaro",
-    "addressCountry": "MX"
-  },
-  "openingHours": [
-    "Mo-Su 00:00-24:00"
-  ],
-  "image": "https://clinicamedicasanjoaquin.com/images/compartir.jpg",
-  "sameAs": [
-    "https://www.facebook.com/clinicassanjoaquin/"
+  "@graph": [
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://clinicamedicasanjoaquin.com/#organizacion",
+      "name": "Clínica San Joaquín",
+      "alternateName": "Clínica Médica San Joaquín",
+      "url": "https://clinicamedicasanjoaquin.com/",
+      "telephone": "+524411009302",
+      "image": "https://clinicamedicasanjoaquin.com/images/compartir.jpg",
+      "sameAs": [
+        "https://www.facebook.com/clinicassanjoaquin/"
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://clinicamedicasanjoaquin.com/contacto.html#tequisquiapan",
+      "name": "Clínica San Joaquín, sucursal Tequisquiapan",
+      "parentOrganization": {
+        "@id": "https://clinicamedicasanjoaquin.com/#organizacion"
+      },
+      "url": "https://clinicamedicasanjoaquin.com/contacto.html",
+      "telephone": "+524411009302",
+      "image": "https://clinicamedicasanjoaquin.com/images/fachada-tequisquiapan.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carretera a Ezequiel Montes 100, Plaza Pedregal",
+        "addressLocality": "Tequisquiapan",
+        "addressRegion": "Querétaro",
+        "addressCountry": "MX"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Carretera+a+Ezequiel+Montes+100%2C+Plaza+Pedregal%2C+Tequisquiapan%2C+Qro.",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://clinicamedicasanjoaquin.com/contacto.html#cadereyta",
+      "name": "Clínica San Joaquín, sucursal Cadereyta",
+      "parentOrganization": {
+        "@id": "https://clinicamedicasanjoaquin.com/#organizacion"
+      },
+      "url": "https://clinicamedicasanjoaquin.com/contacto.html",
+      "telephone": "+524411009302",
+      "image": "https://clinicamedicasanjoaquin.com/images/fachada-cadereyta.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Zaragoza esquina Magnolias, Centro",
+        "addressLocality": "Cadereyta de Montes",
+        "addressRegion": "Querétaro",
+        "addressCountry": "MX"
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJq5817nmD04URualyXnNFU9M",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    }
   ]
 }
   </script>
 
 </head>
 <body class="diseno-clinico">
-  <a class="cinta-promo" href="#promociones">Promoción: consulta general $100 · ultrasonidos $500 · 20% en laboratorio. <span>Hasta enero →</span></a>
+  <a class="cinta-promo" href="#promociones">Promoción: consulta general $100 · ultrasonidos $500 · 20% en laboratorio. <span>Hasta enero de 2027 →</span></a>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
   <header class="encabezado">
     <div class="contenedor encabezado__barra">
-      <a class="logo" href="index.html"><span class="logo__marca" aria-hidden="true">S</span><span class="logo__nombre">Clínica San Joaquín</span></a>
+      <a class="logo" href="index.html"><span class="logo__marca" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 4.5v15M4.5 12h15"/></svg></span><span class="logo__nombre">Clínica San Joaquín</span></a>
       <button class="menu-boton" id="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul>
@@ -89,7 +154,7 @@
             <li><a class="boton-llamar" href="tel:+524411009302">Urgencias: llamar al 441 100 9302</a></li>
           </ul>
         </div>
-        <img class="portada__foto" src="images/portada-tequisquiapan.webp" width="1600" height="900" fetchpriority="high" alt="Entrada de la Clínica Médica San Joaquín en Tequisquiapan, con los anuncios de hospitalización, partos y especialidades">
+        <img class="portada__foto" src="images/portada-tequisquiapan.webp" width="1600" height="900" fetchpriority="high" alt="Entrada de Clínica San Joaquín en Tequisquiapan, con los anuncios de hospitalización, partos y especialidades">
       </div>
     </section>
 
@@ -115,7 +180,7 @@
       <div class="contenedor">
         <div class="seccion__cabeza">
           <h2>Qué se atiende</h2>
-          <a class="enlace-mas" href="servicios.html">Ver los 13 servicios</a>
+          <a class="enlace-mas" href="servicios.html">Ver los 18 servicios</a>
         </div>
         <div class="servicios">
           <article class="servicio">
@@ -167,7 +232,7 @@
 
         <div class="sucursales">
           <article class="sucursal tarjeta">
-            <img class="sucursal__foto" src="images/fachada-tequisquiapan.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Fachada de la Clínica Médica San Joaquín en Tequisquiapan, en Plaza Pedregal">
+            <img class="sucursal__foto" src="images/fachada-tequisquiapan.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Fachada de Clínica San Joaquín en Tequisquiapan, en Plaza Pedregal">
             <h3>Sucursal Tequisquiapan</h3>
             <dl class="sucursal__datos">
               <div><dt>Dirección</dt><dd>Carretera a Ezequiel Montes n.º 100, Plaza Pedregal, Tequisquiapan, Qro.</dd></div>
@@ -177,7 +242,7 @@
             <a class="boton boton--borde" href="https://www.google.com/maps/search/?api=1&amp;query=Carretera+a+Ezequiel+Montes+100%2C+Plaza+Pedregal%2C+Tequisquiapan%2C+Qro." target="_blank" rel="noopener">Abrir Sucursal Tequisquiapan en Google Maps</a>
           </article>
           <article class="sucursal tarjeta">
-            <img class="sucursal__foto" src="images/fachada-cadereyta.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Fachada del Consultorio San Joaquín en Cadereyta, edificio de esquina">
+            <img class="sucursal__foto" src="images/fachada-cadereyta.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Fachada de la sucursal Cadereyta de Clínica San Joaquín, edificio de esquina">
             <h3>Sucursal Cadereyta</h3>
             <dl class="sucursal__datos">
               <div><dt>Dirección</dt><dd>Zaragoza esquina Magnolias, Centro, Cadereyta de Montes, Qro.</dd></div>

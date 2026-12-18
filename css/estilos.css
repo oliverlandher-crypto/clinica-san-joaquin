@@ -445,3 +445,10 @@ p { text-wrap: pretty; }
 .promo__precio small { font-size: 1rem; font-weight: 600; }
 .promo__desc { margin: 0 0 .5rem; color: var(--texto-suave); }
 .promo__boton { margin-top: auto; width: 100%; }
+
+/* Mapas por sucursal dentro de la tarjeta */
+.sucursal .mapa { margin: 0 0 1rem; border: 1px solid var(--borde-campo, #D5DBE3); }
+.sucursal .mapa iframe { height: 260px; }
+/* Evita desborde horizontal en el catálogo a 360 px */
+.catalogo__renglon { flex-wrap: wrap; min-width: 0; }
+.catalogo__sucursal { white-space: normal; margin-left: 0; }
