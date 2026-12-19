@@ -286,7 +286,6 @@ q.addEventListener('input',function(){var v=norm(q.value.trim()),c=0;
 document.querySelectorAll('.directorio').forEach(function(sec){var vis=0;sec.querySelectorAll('li').forEach(function(li){var ok=!v||norm(li.textContent+' '+sec.querySelector('h3').textContent).indexOf(v)>-1;li.hidden=!ok;if(ok)vis++;});sec.hidden=!vis;c+=vis;});
 tot.textContent=c===1?'1 profesional':c+' profesionales';});})();
 </script>
-<!-- Cloudflare Web Analytics: sin cookies. Cambiar PEGAR_TOKEN_AQUI por el token del sitio. -->
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "PEGAR_TOKEN_AQUI"}'></script>
+<!-- Cloudflare Web Analytics (sin cookies) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "eb85c1b4639f48a2a45b7ec786e00f96"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
