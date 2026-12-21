@@ -453,3 +453,12 @@ p { text-wrap: pretty; }
 /* Evita desborde horizontal en el catálogo a 360 px */
 .catalogo__renglon { flex-wrap: wrap; min-width: 0; }
 .catalogo__sucursal { white-space: normal; margin-left: 0; }
+
+/* Atajos arriba de Cómo llegar: quien entra desde Google llega aquí */
+.atajos { display: grid; gap: .75rem; margin-bottom: 2rem; padding: 1rem 1.25rem; border: 1px solid var(--borde-campo, #D5DBE3); border-radius: 12px; background: var(--tinte, #EEEDFF); }
+.atajos__texto { margin: 0; font-weight: 600; }
+.atajos__botones { display: flex; flex-wrap: wrap; gap: .75rem; }
+.atajos__botones .boton { flex: 1 1 100%; }
+.boton--acento { background: var(--acento); border-color: var(--acento); color: #fff; }
+.boton--acento:hover { background: var(--acento-fuerte); border-color: var(--acento-fuerte); color: #fff; }
+@media (min-width: 640px) { .atajos__botones .boton { flex: 0 0 auto; } }
